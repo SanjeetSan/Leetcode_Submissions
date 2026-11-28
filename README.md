@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0056-merge-intervals/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0078-subsets/) | Medium |
 | [0118-pascals-triangle](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0118-pascals-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0222-count-complete-tree-nodes/) | Medium |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0113-path-sum-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
