@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1122-relative-sort-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1122-relative-sort-array/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1122-relative-sort-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1122-relative-sort-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0208-implement-trie-prefix-tree) |
+| [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
