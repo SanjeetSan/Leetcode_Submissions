@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [3146-permutation-difference-between-two-strings](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3146-permutation-difference-between-two-strings](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
