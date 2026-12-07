@@ -22,7 +22,7 @@ public:
     }
     TreeNode* increasingBST(TreeNode* root) {
         traversal(root);
-        sort(values.begin(), values.end());
+        // sort(values.begin(), values.end());
         TreeNode* answer = new TreeNode(values[0]);
         TreeNode* temp = answer;
         for(int i = 1; i < values.size(); i++){
