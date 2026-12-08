@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2256-minimum-average-difference](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0238-product-of-array-except-self) |
 | [0525-contiguous-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [2256-minimum-average-difference](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3904-smallest-stable-index-ii) |
 ## Design
 | Problem Name | Difficulty |
