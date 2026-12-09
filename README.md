@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3146-permutation-difference-between-two-strings](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1487-making-file-names-unique](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1487-making-file-names-unique/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0572-subtree-of-another-tree) |
+| [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
