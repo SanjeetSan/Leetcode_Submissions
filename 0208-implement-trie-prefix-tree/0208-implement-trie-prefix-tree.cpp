@@ -41,20 +41,20 @@ public:
         return curr -> isEnd;
     }
     
-    TrieNode* find(string prefix){
+    // TrieNode* find(string prefix){
+        
+    // }
+
+    bool startsWith(string prefix) {
         TrieNode* curr = root;
         for(char ch : prefix){
             int indx = ch - 'a';
             if(curr -> children[indx] == nullptr){
-                return nullptr;
+                return false;
             }
             curr = curr -> children[indx];
         }
-        return curr;
-    }
-
-    bool startsWith(string prefix) {
-        return find(prefix) != nullptr;
+        return true;
     }
 };
 
