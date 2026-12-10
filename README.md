@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1487-making-file-names-unique](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1487-making-file-names-unique/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
