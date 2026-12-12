@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3904-smallest-stable-index-ii) |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2544-alternating-digit-sum) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3360-stone-removal-game](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3360-stone-removal-game/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3870-count-commas-in-range](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 ## Binary Search Tree
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -449,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
