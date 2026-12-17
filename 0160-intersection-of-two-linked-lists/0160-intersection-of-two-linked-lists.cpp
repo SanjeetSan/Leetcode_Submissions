@@ -9,15 +9,20 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        if(headA == nullptr || headB == nullptr){
-            return nullptr;
+        unordered_map<ListNode*, bool> visited;
+        ListNode* temp = headA;
+
+        while(temp != nullptr){
+            visited[temp] = 1;
+            temp = temp -> next;
         }
-        ListNode* p1 = headA;
-        ListNode* p2 = headB;
-        while(p1 != p2){
-            p1 = (not p1) ? headB : p1->next;
-            p2 = (not p2) ? headA : p2->next;
+        temp = headB;
+        while(temp != nullptr){
+            if(visited.count(temp)){
+                return temp;
+            }
+            temp = temp -> next;
         }
-        return p2;
+        return nullptr;
     }
 };
