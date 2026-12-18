@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1487-making-file-names-unique](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1487-making-file-names-unique/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -505,12 +506,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0739-daily-temperatures/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
