@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3904-smallest-stable-index-ii) |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3146-permutation-difference-between-two-strings](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
