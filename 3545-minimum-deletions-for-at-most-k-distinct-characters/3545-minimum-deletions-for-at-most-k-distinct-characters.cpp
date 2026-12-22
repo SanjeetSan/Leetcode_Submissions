@@ -6,16 +6,18 @@ public:
             mp[ch]++;
         }
         int size = mp.size();
-        if (size <= k)
-            return 0;
-            
+
         vector<int> arr;
         for (auto it : mp)
             arr.push_back(it.second);
         sort(arr.begin(), arr.end());
 
+        int calc = size - k;
+        if(calc <= 0)
+            return 0;
+
         int res = 0;
-        for (int i = 0; i < size - k; i++) {
+        for (int i = 0; i < calc; i++) {
             res += arr[i];
         }
         return res;
