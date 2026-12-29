@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3360-stone-removal-game](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3360-stone-removal-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3870-count-commas-in-range](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 ## Binary Search Tree
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/0542-01-matrix) |
 | [1143-longest-common-subsequence](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -557,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/0204-count-primes/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
