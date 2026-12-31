@@ -12,6 +12,6 @@ public:
                 return m.first;
             }
         }
-        return 0;
+        assert(false);
     }
 };
