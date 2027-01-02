@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1487-making-file-names-unique](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1487-making-file-names-unique/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/SanjeetSan/Leetcode_Submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1487-making-file-names-unique](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1487-making-file-names-unique/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SanjeetSan/Leetcode_Submissions/tree/main/2301-match-substring-after-replacement/) | Hard |
